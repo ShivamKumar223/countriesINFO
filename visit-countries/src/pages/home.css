@@ -1,0 +1,44 @@
+.home{
+    height:25rem;
+    /* width:100vw; */
+    display: flex;
+    background-color: black;
+    padding-left:15%;
+    padding-right: 15%;
+    color: white;
+    font-family: Arial, Sans-serif;
+}
+.heading{
+    width: 50%;
+}
+
+.world{
+    width: 50%;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    /* background-color: red; */
+}
+
+.world img{
+    height:80%;
+}
+
+.heading{
+    padding: 5%;
+
+}
+
+.heading button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border:1px solid white;
+    background-color: transparent;
+    height: 2rem;
+    width: 9rem;
+    border-radius: 0.7rem;
+    display: flex;
+    gap: 5px;
+    color:white;
+}

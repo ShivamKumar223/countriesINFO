@@ -5,7 +5,7 @@ import { Contect } from "./pages/Contect";
 import { Country } from "./pages/Country";
 import { About } from "./pages/About";
 import { AppLayout } from "./components/Layout/AppLayout";
-import { ErrorPage } from "./pages/UI/ErrorPage";
+import { ErrorPage } from "./pages/ErrorPage";
 
 const router = createBrowserRouter([
 
